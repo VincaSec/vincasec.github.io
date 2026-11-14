@@ -2,9 +2,12 @@
 title: "Malver u poslovnim emailovima: analiza i primeri zlonamernih skripti"
 date: 2025-06-05
 categories: [Malware, Phishing, Email]
+
+description: "Masovna zlonamerna email kampanja stiže do gotovo svih inboxa, pažljivo maskirana tako da je čak i Gmail-ov anti-spam nije uspeo da detektuje. Detalji headera otkrivaju da priloženi fajl nije PDF, već slika navodne fakture, a link vodi ka .js fajlu. Analiza pokriva GeoIP i cloaking tehnike, Crowdsourced IDS detekcije (Remcos RAT C2, ReverseLoader), lančanu infekciju preko .js i PowerShell fajlova, kao i detaljnu deobfuskaciju JavaScript downloadera i Base64-enkodiranog PowerShell loadera koji na kraju isporučuje Remcos malver."
+
 ---
 
-Ova poruka se masovno širi i stiže do gotovo svih inboxa, jer je pažljivo maskirana, pa čak ni Gmail-ov anti-spam sistem nije uspeo da je detektuje. Nisam imao pristup celom headeru emaila, ali je jedan korisnik sa Reddita podelio zanimljive delove headera gde se vidi da priloženi fajl zapravo nije PDF, već slika navodne fakture, i da link vodi ka .js fajlu.
+Ova poruka se masovno širi i stiže gotovo do svakog inboxa. Pažljivo je maskirana, pa čak ni Gmail-ov anti-spam sistem nije uspeo da je uhvati. Nisam imao pristup celom headeru emaila, ali je jedan korisnik sa Reddita podelio zanimljive delove headera. Iz njih se vidi da priloženi fajl zapravo nije PDF, već slika navodne fakture, a da link vodi ka .js fajlu.
 
 ![Phishing Email](/assets/2025/Email/fishpam.png)
 
@@ -15,7 +18,7 @@ Na osnovu pretrage email adrese, naleteo sam na sajt CompanyWall gde se pokazuje
 
 ---
 
-## Kako malware funkcioniše: GeoIP i cloaking tehnike
+## Kako malver funkcioniše: GeoIP i cloaking tehnike
 
 Malver u ovom slučaju koristi GeoIP servis kako bi odredio geografsku lokaciju žrtve. Ovo mu omogućava prilagođavanje ponašanja u zavisnosti od regiona, izbegavanje pravnih posledica i zaobilaženje bezbednosnih mera. Na osnovu lokacije može lažno da se predstavi kao lokalni entitet, koristi lokalni jezik i cilja specifične sisteme, čime povećava efikasnost napada i otežava detekciju.
 

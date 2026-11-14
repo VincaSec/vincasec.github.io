@@ -5,6 +5,9 @@ categories: [Malware, Wireshark]
 image:
   path: /assets/2026/STRRAT/rat.jpg
   alt: STRRAT C2 Network Traffic Analysis
+
+description: "Wireshark analysis of a PCAP file revealed STRRAT malware command-and-control communication from an infected workstation. By examining DNS, HTTP, SMB, and LDAP traffic, the analysis identified C2 heartbeat messages, Base64-encoded file system enumeration, and geolocation checks used by the attackers to profile the compromised host."
+
 ---
 
 ## Introduction

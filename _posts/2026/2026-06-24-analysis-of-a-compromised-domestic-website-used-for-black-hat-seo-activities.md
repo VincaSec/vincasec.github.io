@@ -1,16 +1,22 @@
 ---
 title: "Analysis of a Domestic Website Compromise and Its Abuse for Black Hat SEO Activities"
 date: 2026-06-24
-categories: [Cyber Security, Incident Response, OSINT]
+categories: [incident-response, OSINT, seo-spam]
+
+image:
+  path: /assets/2026/seo-spam/pf4.png
+  alt: "Japanese SEO spam cloaking analysis"
+
+description: "A compromised domestic website was repurposed for Black Hat SEO, serving fake Japanese e-commerce pages to Googlebot via cloaking while regular visitors saw the original content"
 
 
 ---
 
 ## Executive Summary
 
-During the analysis of a website, I tested the content served to different User-Agent identities. Special attention was given to the server's response when accessed using the Googlebot User-Agent, a common technique for identifying SEO spam compromises.
+So while I was going through the site, I tested how the server responds to different User-Agent identities. I was particularly interested in what happens when you hit it with the Googlebot User-Agent, since that's a common trick for spotting SEO spam compromises.
 
-The analysis confirmed that the website serves different content to crawlers than to regular visitors, which is a strong indicator of a compromise associated with an SEO spam campaign.
+The analysis confirmed that the site serves different content to crawlers than it does to regular visitors, which is a strong sign that it's been compromised as part of an SEO spam campaign.
 
 ---
 
@@ -34,19 +40,18 @@ The retrieved HTML content was then analyzed to identify anomalies, external ref
 
 ## Findings
 
-### 1. Cloaking Technique
+### Cloaking Technique
 
 The server returned content that significantly differed from the website's expected content.
 
 Instead of legitimate website content, the response contained a complete Japanese e-commerce page.
 
-This behavior is characteristic of an SEO cloaking technique, where search engine crawlers are presented with content different from what regular users see.
-
+This is classic SEO cloaking, crawlers get shown different content than what regular users actually see.
 ![Shop](/assets/2026/seo-spam/pf.png)
 
 ![Shop](/assets/2026/seo-spam/pf1.png)
 
-### 2. Japanese SEO Spam
+### Japanese SEO Spam
 
 The HTML document contained elements such as:
 
@@ -62,11 +67,11 @@ I also identified numerous pages following patterns such as:
 /products/0e7e351645701
 ```
 
-These findings indicate the presence of mass-generated spam pages designed specifically for search engine indexing.
+So basically, what I found points to a bunch of mass-generated spam pages that exist purely to get indexed by search engines.
 
 ![Code](/assets/2026/seo-spam/pf2.png)
 
-### 3. Use of Content from a Japanese E-Commerce Platform
+### Use of Content from a Japanese E-Commerce Platform
 
 While reviewing the retrieved HTML content in a browser, I observed images of Japanese products, including electronic equipment and various consumer goods.
 
@@ -110,9 +115,9 @@ To reduce the risk of future compromises, I recommend implementing the following
 
 ## Conclusion
 
-By analyzing the content served to the Googlebot User-Agent, I confirmed the presence of a Japanese SEO spam campaign on the analyzed domain.
+By looking at what the server was serving to the Googlebot User-Agent, I was able to confirm a Japanese SEO spam campaign on the domain I was analyzing.
 
-The available evidence points to a cloaking setup where search engines were shown auto-generated pages imitating a Japanese e-commerce site, complete with product-style images, keyword-heavy titles, and a large set of dynamically created URLs. This strongly suggests the domain had been taken over and repurposed for Black Hat SEO activity. However, without a deeper technical inspection of the server environment, application code, access logs, and configuration settings, the exact origin of the compromise cannot be confirmed.
+Everything I found points to a cloaking setup where search engines were being shown auto-generated pages that mimic a Japanese e-commerce site, complete with product-style images, keyword-stuffed titles, and a whole bunch of dynamically created URLs. That's a pretty strong sign the domain had been taken over and repurposed for Black Hat SEO. That said, without digging deeper into the server environment, application code, access logs, and config settings, I can't say for sure where the compromise actually started.
 
 ## Sources
 
