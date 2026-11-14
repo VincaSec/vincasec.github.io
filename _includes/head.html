@@ -29,10 +29,18 @@
         {% include media-url.html src=src subpath=page.media_subpath absolute=true %}
       {%- endcapture -%}
 
-      {%- capture old_url -%}{{ src | absolute_url }}{%- endcapture -%}
-      {%- capture new_url -%}{{ img_url }}{%- endcapture -%}
+      {%- capture og_image -%}
+        <meta property="og:image" content="{{ img_url }}" />
+      {%- endcapture -%}
 
-      {% assign seo_tags = seo_tags | replace: old_url, new_url %}
+      {%- capture twitter_image -%}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content="{{ img_url }}" />
+      {%- endcapture -%}
+
+      {% assign old_meta_clip = '<meta name="twitter:card" content="summary" />' %}
+      {% assign new_meta_clip = og_image | append: twitter_image %}
+      {% assign seo_tags = seo_tags | replace: old_meta_clip, new_meta_clip %}
     {% endunless %}
 
   {% elsif site.social_preview_image %}
