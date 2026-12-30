@@ -12,6 +12,7 @@ tabs:
   # format: <filename_without_extension>: <value>
   home: Home
   categories: Blog
+  tags: Tags
   archives: Timeline
   projects: Projects
   about: About

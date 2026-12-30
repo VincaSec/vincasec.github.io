@@ -1,7 +1,8 @@
 ---
 title: "Advanced ClickFix Wallet Drainer on a School Website - Malware Analysis and Decryption"
 date: 2026-11-14 00:00:00 +0100
-categories: [Malware Analysis, clickfix, wallet-drainer, infostealer]
+categories: [Malware, Malware Analysis]
+tags: [clickfix, wallet-drainer, infostealer, javascript, deobfuscation]
 
 image:
   path: /assets/2026/clickfix/rs33.png

@@ -1,9 +1,12 @@
 ---
 title: "How I Discovered SFTP Credentials from a Popular Electronics Store’s Webshop"
 date: 2024-04-17 
-categories: [Vulnerabilities, Leak]
-image: https://miro.medium.com/v2/resize:fit:720/format:webp/1*jl0iPc9_cjHf6o75EEINsg.png
-alt: "LeakIX"
+categories: [Security, Vulnerabilities]
+tags: [data-leak, misconfiguration, leakix, sftp]
+description: "How a publicly accessible .vscode/sftp.json file on a development subdomain, found with LeakIX, exposed the SFTP credentials of a well-known electronics store."
+image:
+  path: /assets/covers/sftp-credentials.png
+  alt: "Exposed .vscode/sftp.json file"
 ---
 
 I used website LeakIX to uncover exposed configuration files and credentials, to investigate a domain for security vulnerabilities. My goal was to identify any potential leaks or misconfigurations that could pose a risk. Entering the domain of a well-known electronics store, I quickly found several misconfigurations, including one that stood out: a subdomain named **dev.api.target.com**. I can’t write real name of domain because of privacy and security reasons, so I will use **target.com**.

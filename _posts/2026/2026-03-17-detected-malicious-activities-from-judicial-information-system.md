@@ -1,7 +1,8 @@
 ---
 title: "Detected Malicious Activities Originating from Judicial Information System"
 date: 2026-03-17
-categories: [Security, Network, Incidents]
+categories: [Security, Incidents]
+tags: [network, malicious-ip, brute-force, wordpress]
 
 description: "An analysis of a Serbian judicial sector IP address revealed Indicators of Compromise, including vulnerability scanning and brute-force attacks against WordPress sites"
 

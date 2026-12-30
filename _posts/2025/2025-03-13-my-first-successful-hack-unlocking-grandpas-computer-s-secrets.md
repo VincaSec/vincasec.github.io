@@ -1,9 +1,12 @@
 ---
 title: "My First Successful Hack: Unlocking Grandpa’s Computer’s Secrets"
 date: 2025-03-13 
-categories: [Pentest, Nmap, Metasploit]
-image: https://wallpapercg.com/download/hacker-3529x1960-22383.jpeg
-alt: "wallpaper"
+categories: [Security, Pentest]
+tags: [nmap, metasploit, eternalblue, ms17-010, smb]
+description: "A story about my first ethical hacking experiment: scanning Grandpa's old Windows 7 PC with Nmap and testing it for EternalBlue (MS17-010) with Metasploit."
+image:
+  path: /assets/covers/grandpas-pc.png
+  alt: "Old PC vulnerable to MS17-010"
 ---
 
 When I was a kid, I loved visiting my grandparents’ house. It wasn’t just about getting spoiled with snacks or hearing Grandpa’s never-ending stories from the good old days, it was about the one thing that stood out in their house like a glowing treasure: Grandpa’s old desktop PC. This wasn’t any sleek, modern machine, no sir. This was the ancient HP Compaq 6200 Pro SFF PC running Windows 7, a relic from another time that probably had more dust than RAM. But to me, it was a playground.
