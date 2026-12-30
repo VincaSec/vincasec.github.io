@@ -4,8 +4,9 @@ date: 2025-04-01
 categories: [Malware, Malware Analysis]
 tags: [cracked-software, piracy, virustotal, any-run]
 description: "How I check cracked software for malware using VirusTotal and the Any.Run sandbox, and why downloading programs from untrusted sources is risky."
-image: https://miro.medium.com/v2/resize:fit:640/format:webp/1*wEWINE2Ann0Ok4agc5R69g.jpeg
-alt: "wallpaper"
+image:
+  path: /assets/covers/cracked-software.png
+  alt: "Cracked setup.exe under a magnifying glass"
 ---
 
 Like any other student, I have to spend a lot of time on my computer for multiple reasons. Be it for taking care of personal projects, school tasks, or even conducting research; I depend on my computer and the appropriate software. There are instances where some programs are either extremely expensive or difficult to find. These scenarios sorely tempt me to seek out cracked versions of software. Even though the prospect is tempting, I have learned the hard way of why cracked software is not an option from a functional point of view. From using it, I have learned all too well the negative consequences it can lead to. That is why I have found numerous ways to identify suspicious programs such as cracked software to keep myself safe.

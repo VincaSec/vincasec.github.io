@@ -4,8 +4,9 @@ date: 2024-04-09
 categories: [Malware, Infostealer]
 tags: [infostealer, email, hudson-rock, passwords]
 description: "What infostealers are, how to check whether your email address was exposed using Hudson Rock, and which steps to take if your credentials were compromised."
-image: https://miro.medium.com/v2/resize:fit:720/format:webp/1*PMw6Ya9urU_gA-BdHC1h_g.jpeg
-alt: "wallpaper virus"
+image:
+  path: /assets/covers/infostealer-email.png
+  alt: "Envelope with leaked login data"
 ---
 
 # How to Check if Your Email Has Been Compromised
