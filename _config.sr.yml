@@ -1,0 +1,29 @@
+# Serbian version of the site, served under /sr/
+# Used together with the main config:
+#   bundle exec jekyll b --config _config.yml,_config.sr.yml -d _site/sr
+
+lang: sr-Latn
+baseurl: "/sr"
+
+# Posts and tabs are read from sr/_posts and sr/_tabs
+collections_dir: sr
+
+description: CTF writeup-i, analiza mreže, analiza malvera i infosec tutorijali
+
+pwa:
+  enabled: true
+  cache:
+    enabled: true
+    deny_paths:
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - CNAME
+  - purgecss.js
+  - rollup.config.js
+  - "package*.json"

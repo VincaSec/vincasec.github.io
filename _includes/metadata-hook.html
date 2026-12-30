@@ -1,0 +1,81 @@
+<!-- Language versions of this page -->
+{% unless page.url == '/404.html' %}
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.url }}">
+  <link rel="alternate" hreflang="sr-Latn" href="{{ site.url }}/sr{{ page.url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url }}">
+{% endunless %}
+
+<style>
+  #lang-switch {
+    display: inline-flex;
+    flex-shrink: 0;
+    margin: 0 0.5rem;
+    border: 1px solid var(--main-border-color, #4a4b50);
+    border-radius: 1rem;
+    overflow: hidden;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  #lang-switch > * {
+    padding: 0.5rem 0.7rem;
+    color: var(--text-muted-color);
+    text-decoration: none;
+    border: 0;
+  }
+
+  #lang-switch a:hover,
+  #lang-switch a:focus-visible {
+    color: var(--link-color);
+  }
+
+  #lang-switch > [aria-current] {
+    background: #33e08a;
+    color: #06210f;
+  }
+
+  /* make room for the search box on small screens */
+  #sidebar-trigger.d-none ~ #lang-switch {
+    display: none;
+  }
+
+  @media (min-width: 850px) {
+    #topbar-title + #lang-switch {
+      margin-left: auto;
+    }
+  }
+
+  /* tables that wrap instead of scrolling on phones */
+  .table-wrapper > table.ioc td,
+  .table-wrapper > table.wrap td {
+    white-space: normal;
+  }
+
+  table.ioc td code {
+    word-break: break-all;
+  }
+
+  @media (max-width: 576px) {
+    table.ioc thead {
+      display: none;
+    }
+
+    table.ioc tr,
+    table.ioc td {
+      display: block;
+    }
+
+    table.ioc tr {
+      padding: 0.5rem 0;
+    }
+
+    .table-wrapper > table.ioc td {
+      padding: 0.15rem 1rem;
+    }
+
+    table.ioc td:first-child {
+      font-weight: 600;
+    }
+  }
+</style>

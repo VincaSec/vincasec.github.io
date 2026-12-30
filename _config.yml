@@ -113,7 +113,7 @@ avatar: https://avatars.githubusercontent.com/u/130509879?v=4
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: # string, local or CORS resources
+social_preview_image: /assets/img/share.png # string, local or CORS resources
 
 # boolean type, the global switch for TOC in posts.
 toc: true
@@ -156,6 +156,7 @@ pwa:
     # Usually its value is the `baseurl` of another website that
     # shares the same domain name as the current website.
     deny_paths:
+      - "/sr" # the Serbian version of the site
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 paginate: 10
@@ -220,6 +221,7 @@ exclude:
   - "*.gem"
   - "*.gemspec"
   - docs
+  - sr # built separately, see _config.sr.yml
   - tools
   - README.md
   - LICENSE

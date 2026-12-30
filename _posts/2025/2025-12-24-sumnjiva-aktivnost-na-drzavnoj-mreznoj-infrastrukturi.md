@@ -1,12 +1,12 @@
 ---
-title: "Sumnjiva mrežna aktivnost sa IP adrese državnog ASN-a"
+title: "Suspicious Network Activity from a Government ASN IP Address"
 date: 2025-12-24
 categories: [network]
 tags: [network]
-description: "Analiza sumnjive mrežne aktivnosti sa IP adrese unutar državnog ASN-a: ponavljani pokušaji pristupa mejl nalozima preko POP3 i IMAP servisa i mogući uzroci."
+description: "Analysis of suspicious network activity from an IP address within a government ASN: repeated attempts to access mail accounts over POP3 and IMAP, and the possible causes."
 ---
 
-Tokom decembra primećena je sumnjiva aktivnost na mreži koja potiče sa IP adrese unutar jednog državnog ASN-a. Nekoliko nezavisnih bezbednosnih servisa označilo je ovu IP adresu kao malicioznu, zbog ponavljanih pokušaja automatizovanog pristupa udaljenim sistemima, što ukazuje na moguće pokušaje prijave ili skeniranja servera.
+During December, suspicious network activity was observed originating from an IP address within a government ASN. Several independent security services flagged this IP address as malicious because of repeated automated attempts to access remote systems, which points to possible login attempts or server scanning.
 
 
 ![Crowdsec](https://i.postimg.cc/ZnJjCwPn/rs.png)  
@@ -15,16 +15,16 @@ Tokom decembra primećena je sumnjiva aktivnost na mreži koja potiče sa IP adr
 
 ![Crowdsec](https://i.postimg.cc/Jn3Vfd4H/rs5.png) 
 
-Analiza dostupnih podataka pokazuje da sa ove adrese tokom dužeg perioda dolazi do pokušaja pristupa mejl nalozima, uglavnom preko POP3 i IMAP servisa. Aktivnost nije izolovana ili kratkotrajna, već se ponavlja nedeljama, sa obrascima koji podsećaju na ponašanje kompromitovanih sistema ili uređaja zaraženih malverom.
+The available data shows that attempts to access mail accounts, mostly over POP3 and IMAP, have been coming from this address over an extended period. The activity is neither isolated nor short-lived; it has been recurring for weeks, with patterns that resemble the behavior of compromised systems or malware-infected devices.
 
 ![AbuseIPDB](https://i.postimg.cc/FKsLdw8T/rs2.png)
 
 ![AbuseIPDB](https://i.postimg.cc/G3YH2c94/rs3.png)
 
 
-Pored toga, IP adresa je u različitim trenucima bila povezana sa većim brojem NAS uređaja koji koriste servise za daljinski pristup. Takvi uređaji često automatski kreiraju poddomene radi lakšeg povezivanja spolja, ali ukoliko nisu pravilno podešeni ili ažurirani, mogu postati izvor bezbednosnih problema, čak i bez znanja svojih vlasnika.
+In addition, the IP address was at various times associated with a larger number of NAS devices that use remote access services. Such devices often create subdomains automatically to make external connections easier, but if they are not properly configured or updated, they can become a source of security problems, even without their owners' knowledge.
 
 ![VirusTotal](https://i.postimg.cc/4NSMSTb7/rs4.png)
 
-Iako nije moguće sa sigurnošću utvrditi tačan uzrok ili konkretan uređaj iza ove aktivnosti, činjenica da je IP adresa dospela na više javnih bezbednosnih lista ukazuje na postojanje stvarnog i još nerešenog problema.
+Although the exact cause or the specific device behind this activity cannot be determined with certainty, the fact that the IP address ended up on several public security lists points to a real and still unresolved problem.
 

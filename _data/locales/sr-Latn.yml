@@ -1,0 +1,81 @@
+# The layout text of site
+
+layout:
+  post: Post
+  category: Kategorija
+  tag: Tag
+
+tabs:
+  # format: <filename_without_extension>: <value>
+  home: Početna
+  categories: Blog
+  tags: Tagovi
+  archives: Arhiva
+  projects: Projekti
+  about: O meni
+
+search:
+  hint: pretraga
+  cancel: Otkaži
+  no_results: Nema rezultata.
+
+panel:
+  lastmod: Nedavno ažurirano
+  trending_tags: Popularni tagovi
+  toc: Sadržaj
+
+copyright:
+  license:
+    template: Autor je ovaj post objavio pod licencom :LICENSE_NAME.
+    name: CC BY 4.0
+    link: https://creativecommons.org/licenses/by/4.0/
+
+  brief: Neka prava zadržana.
+  verbose: >-
+    Osim ako nije drugačije navedeno, postovi na ovom sajtu su objavljeni
+    pod licencom Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+meta: Tema :THEME za :PLATFORM.
+
+not_found:
+  statement: Nažalost, ova stranica ne postoji ili je premeštena.
+
+notification:
+  update_found: Dostupna je nova verzija sadržaja.
+  update: Ažuriraj
+
+post:
+  written_by: Autor
+  posted: Objavljeno
+  updated: Ažurirano
+  words: reči
+  pageview_measure: pregleda
+  read_time:
+    unit: min
+    prompt: čitanja
+  relate_posts: Pročitaj još
+  share: Podeli
+  button:
+    next: Noviji
+    previous: Stariji
+    copy_code:
+      succeed: Kopirano!
+    share_link:
+      title: Kopiraj link
+      succeed: Link je kopiran!
+
+df:
+  post:
+    strftime: "%d.%m.%Y."
+    dayjs: "DD.MM.YYYY."
+  archives:
+    strftime: "%m."
+    dayjs: "MMM"
+
+categories:
+  category_measure:
+    singular: kategorija
+    plural: kategorije
+  post_measure:
+    singular: post
+    plural: posta

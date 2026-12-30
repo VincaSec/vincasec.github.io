@@ -148,3 +148,13 @@ This indicates that the malware was actively enumerating the file system and col
 This analysis proved to be highly valuable and educational. By examining network traffic across multiple protocols **DNS, HTTP, SMB, and LDAP**. I was able to observe normal enterprise network behavior while also identifying suspicious and malicious communications.
 
 Tracking the STRRAT malware’s **C2 heartbeat messages** provided clear evidence of system compromise and demonstrated how attackers collect system, user, and file structure information from infected hosts. While most of the observed traffic was legitimate, a small number of external IP addresses and HTTP requests stood out as malicious.
+
+## Indicators of Compromise (IOC)
+
+| Type | Indicator | Description |
+| :--- | :--- | :--- |
+| IP address | `141.98.10[.]79` | STRRAT C2 server (Lithuania, AS209605 UAB Host Baltic) |
+| Network pattern | `ping\|STRRAT` | Heartbeat message sent to the C2 server |
+{: .ioc }
+
+_Domains, URLs and IP addresses are defanged so they cannot be opened by accident._

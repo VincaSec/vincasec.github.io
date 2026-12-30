@@ -396,4 +396,14 @@ If a site asks you to press `Win+R`, `Win+X`, open `Terminal`, or paste a comman
 ## Conclusion
 In the end, a question remains that goes beyond code and encryption. Why did we even believe that a machine was asking us to be human? ClickFix attacks what makes us human: habit, trust, the fear of missing out. As long as we believe that the system is checking us rather than us checking it, one clipboard, one Enter, one moment of carelessness can cost us dearly. Perhaps the greatest irony is that the machine taught us not to trust machines, but the human taught us to trust words.
 
+## Indicators of Compromise (IOC)
 
+| Type | Indicator | Description |
+| :--- | :--- | :--- |
+| Domain | `interseq[.]at` | Hosts the malicious JavaScript loader |
+| URL | `hxxps://interseq[.]at/ae8ouxb9gx/api?_v=29890845` | Address the loader was downloaded from |
+| ETH address | `0xb6bc9e1d0b2fb96ab7c47e04cb0be477410bc1f2` | Presumed attacker address, no transactions at the time of analysis |
+| HTML attribute | `data-hd510c3` | Marker the malware places on its own elements |
+{: .ioc }
+
+_Domains, URLs and IP addresses are defanged so they cannot be opened by accident._
