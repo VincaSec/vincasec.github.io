@@ -1,8 +1,8 @@
 ---
 title: "PicoCTF - CanYouSee Writeup"
 date: 2025-05-01
-categories: [forensics]
-tags: [forensics]
+categories: [ctf]
+tags: [ctf, forensics]
 description: "Writeup for the picoCTF challenge CanYouSee: finding a Base64-encoded flag hidden in image metadata with ExifTool."
 image: /assets/2025/PicoCTF/logo-picoctf.jpg
 alt: "picoCTF wallpaper"
