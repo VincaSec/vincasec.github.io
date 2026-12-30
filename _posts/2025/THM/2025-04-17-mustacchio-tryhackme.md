@@ -1,7 +1,7 @@
 ---
 title: "TryHackMe - Mustacchio  Writeup"
 date: 2025-04-17
-categories: [CTF, TryHackMe]
+categories: [pentest]
 tags: [pentest, nmap, web-security]
 description: "Writeup for the TryHackMe room Mustacchio: directory brute-forcing with Gobuster, credentials found in a SQLite backup file, and access to the admin panel."
 image: /assets/2025/THM/Mustacchio/logo.png

@@ -1,7 +1,7 @@
 ---
 title: "My First Successful Hack: Unlocking Grandpa’s Computer’s Secrets"
 date: 2025-03-13 
-categories: [Security, Pentest]
+categories: [pentest]
 tags: [pentest, nmap]
 description: "A story about my first ethical hacking experiment: scanning Grandpa's old Windows 7 PC with Nmap and testing it for EternalBlue (MS17-010) with Metasploit."
 ---

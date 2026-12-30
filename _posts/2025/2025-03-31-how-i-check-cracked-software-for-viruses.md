@@ -1,7 +1,7 @@
 ---
 title: "How I Check Cracked Software for Viruses"
 date: 2025-04-01
-categories: [Malware, Malware Analysis]
+categories: [virustotal]
 tags: [virustotal]
 description: "How I check cracked software for malware using VirusTotal and the Any.Run sandbox, and why downloading programs from untrusted sources is risky."
 ---

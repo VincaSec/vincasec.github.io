@@ -1,7 +1,7 @@
 ---
 title: "How I Discovered SFTP Credentials from a Popular Electronics Store’s Webshop"
 date: 2024-04-17 
-categories: [Security, Vulnerabilities]
+categories: [data-leak]
 tags: [data-leak, web-security, osint]
 description: "How a publicly accessible .vscode/sftp.json file on a development subdomain, found with LeakIX, exposed the SFTP credentials of a well-known electronics store."
 ---

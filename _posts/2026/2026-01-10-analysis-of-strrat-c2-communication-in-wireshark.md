@@ -1,7 +1,7 @@
 ---
 title: "Analysis of STRRAT C2 Communication in Wireshark"
 date: 2026-01-10
-categories: [Malware, Network Analysis]
+categories: [wireshark]
 tags: [wireshark, forensics]
 image:
   path: /assets/2026/STRRAT/rat.jpg

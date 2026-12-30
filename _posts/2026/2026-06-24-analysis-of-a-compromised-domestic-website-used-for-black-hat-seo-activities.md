@@ -1,7 +1,7 @@
 ---
 title: "Analysis of a Domestic Website Compromise and Its Abuse for Black Hat SEO Activities"
 date: 2026-06-24
-categories: [Security, Incidents]
+categories: [web-security]
 tags: [web-security, osint]
 
 image:

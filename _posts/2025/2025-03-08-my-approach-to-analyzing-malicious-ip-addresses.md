@@ -1,7 +1,7 @@
 ---
 title: "My Approach to Analyzing Malicious IP Addresses"
 date: 2025-03-09 
-categories: [Security, OSINT]
+categories: [osint]
 tags: [osint, network, virustotal]
 
 description: "A step-by-step OSINT workflow for investigating a malicious IP address, using WHOIS, reverse IP lookup, Shodan, Censys, AbuseIPDB, VirusTotal, iknowwhatyoudownloaded, and ThreatBook.io. The case study examines an FPT Telecom IP in Vietnam linked to a Squid proxy vulnerable to CVE-2024-45802 and CVE-2024-25617, OpenVPN Access Server, and tampered uTorrent executables, illustrating how attackers use anonymizing services for malicious activity."

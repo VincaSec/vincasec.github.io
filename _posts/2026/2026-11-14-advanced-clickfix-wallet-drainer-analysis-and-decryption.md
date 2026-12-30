@@ -1,7 +1,7 @@
 ---
 title: "Advanced ClickFix Wallet Drainer on a School Website - Malware Analysis and Decryption"
 date: 2026-11-14 00:00:00 +0100
-categories: [Malware, Malware Analysis]
+categories: [infostealer]
 tags: [infostealer, deobfuscation]
 
 image:
