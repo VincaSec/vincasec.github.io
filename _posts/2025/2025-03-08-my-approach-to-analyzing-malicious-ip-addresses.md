@@ -2,7 +2,7 @@
 title: "My Approach to Analyzing Malicious IP Addresses"
 date: 2025-03-09 
 categories: [Security, OSINT]
-tags: [osint, malicious-ip, network, shodan, virustotal]
+tags: [osint, network, virustotal]
 image:
   path: /assets/covers/malicious-ip.png
   alt: "Malicious IP address analysis workflow"

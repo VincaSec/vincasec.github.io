@@ -2,7 +2,7 @@
 title: "My First Successful Hack: Unlocking Grandpa’s Computer’s Secrets"
 date: 2025-03-13 
 categories: [Security, Pentest]
-tags: [nmap, metasploit, eternalblue, ms17-010, smb]
+tags: [pentest, nmap]
 description: "A story about my first ethical hacking experiment: scanning Grandpa's old Windows 7 PC with Nmap and testing it for EternalBlue (MS17-010) with Metasploit."
 image:
   path: /assets/covers/grandpas-pc.png

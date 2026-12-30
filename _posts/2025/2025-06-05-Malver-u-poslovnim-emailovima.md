@@ -2,7 +2,7 @@
 title: "Malver u poslovnim emailovima: analiza i primeri zlonamernih skripti"
 date: 2025-06-05
 categories: [Malware, Phishing]
-tags: [phishing, email, remcos, powershell, javascript, deobfuscation]
+tags: [deobfuscation, virustotal]
 
 description: "Masovna zlonamerna email kampanja stiže do gotovo svih inboxa, pažljivo maskirana tako da je čak i Gmail-ov anti-spam nije uspeo da detektuje. Detalji headera otkrivaju da priloženi fajl nije PDF, već slika navodne fakture, a link vodi ka .js fajlu. Analiza pokriva GeoIP i cloaking tehnike, Crowdsourced IDS detekcije (Remcos RAT C2, ReverseLoader), lančanu infekciju preko .js i PowerShell fajlova, kao i detaljnu deobfuskaciju JavaScript downloadera i Base64-enkodiranog PowerShell loadera koji na kraju isporučuje Remcos malver."
 
