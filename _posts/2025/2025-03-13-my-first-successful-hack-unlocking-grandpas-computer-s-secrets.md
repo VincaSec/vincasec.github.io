@@ -4,9 +4,8 @@ date: 2025-03-13
 categories: [Security, Pentest]
 tags: [pentest, nmap]
 description: "A story about my first ethical hacking experiment: scanning Grandpa's old Windows 7 PC with Nmap and testing it for EternalBlue (MS17-010) with Metasploit."
-image:
-  path: /assets/covers/grandpas-pc.png
-  alt: "Old PC vulnerable to MS17-010"
+image: https://wallpapercg.com/download/hacker-3529x1960-22383.jpeg
+alt: "wallpaper"
 ---
 
 When I was a kid, I loved visiting my grandparents’ house. It wasn’t just about getting spoiled with snacks or hearing Grandpa’s never-ending stories from the good old days, it was about the one thing that stood out in their house like a glowing treasure: Grandpa’s old desktop PC. This wasn’t any sleek, modern machine, no sir. This was the ancient HP Compaq 6200 Pro SFF PC running Windows 7, a relic from another time that probably had more dust than RAM. But to me, it was a playground.
