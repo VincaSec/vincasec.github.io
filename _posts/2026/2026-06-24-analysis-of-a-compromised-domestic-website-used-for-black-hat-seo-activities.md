@@ -2,7 +2,7 @@
 title: "Analysis of a Domestic Website Compromise and Its Abuse for Black Hat SEO Activities"
 date: 2026-06-24
 categories: [Security, Incidents]
-tags: [incident-response, osint, seo-spam, cloaking]
+tags: [web-security, osint]
 
 image:
   path: /assets/2026/seo-spam/pf4.png

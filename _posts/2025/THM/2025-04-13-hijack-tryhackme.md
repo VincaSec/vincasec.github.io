@@ -2,7 +2,7 @@
 title: "TryHackMe - Hijack Writeup"
 date: 2025-04-13
 categories: [CTF, TryHackMe]
-tags: [ctf, writeup, nmap, nfs, ftp]
+tags: [pentest, nmap, web-security]
 description: "Writeup for the TryHackMe room Hijack: from an Nmap scan and a misconfigured NFS share to FTP credentials and further access to the machine."
 image: /assets/2025/THM/Hijack/logo.png
 alt: "tryhackme wallpaper"
