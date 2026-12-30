@@ -1,7 +1,9 @@
 ---
 title: "How I Discovered SFTP Credentials from a Popular Electronics Store’s Webshop"
 date: 2024-04-17 
-categories: [Vulnerabilities, Leak]
+categories: [Security, Vulnerabilities]
+tags: [data-leak, misconfiguration, leakix, sftp]
+description: "How a publicly accessible .vscode/sftp.json file on a development subdomain, found with LeakIX, exposed the SFTP credentials of a well-known electronics store."
 image: https://miro.medium.com/v2/resize:fit:720/format:webp/1*jl0iPc9_cjHf6o75EEINsg.png
 alt: "LeakIX"
 ---

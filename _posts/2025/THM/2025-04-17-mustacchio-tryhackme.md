@@ -1,7 +1,9 @@
 ---
 title: "TryHackMe - Mustacchio  Writeup"
 date: 2025-04-17
-categories: [CTF, tryhackme]
+categories: [CTF, TryHackMe]
+tags: [ctf, writeup, nmap, gobuster, sqlite]
+description: "Writeup for the TryHackMe room Mustacchio: directory brute-forcing with Gobuster, credentials found in a SQLite backup file, and access to the admin panel."
 image: /assets/2025/THM/Mustacchio/logo.png
 alt: "tryhackme wallpaper"
 ---

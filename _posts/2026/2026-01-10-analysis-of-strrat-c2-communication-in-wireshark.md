@@ -1,7 +1,8 @@
 ---
 title: "Analysis of STRRAT C2 Communication in Wireshark"
 date: 2026-01-10
-categories: [Malware, Wireshark]
+categories: [Malware, Network Analysis]
+tags: [wireshark, strrat, c2, pcap]
 image:
   path: /assets/2026/STRRAT/rat.jpg
   alt: STRRAT C2 Network Traffic Analysis

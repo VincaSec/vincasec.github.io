@@ -1,7 +1,8 @@
 ---
 title: "My Approach to Analyzing Malicious IP Addresses"
 date: 2025-03-09 
-categories: [Malware, OSINT, Network]
+categories: [Security, OSINT]
+tags: [osint, malicious-ip, network, shodan, virustotal]
 image: https://miro.medium.com/v2/resize:fit:720/format:webp/1*mw8GRH4-AgfOZqXVYr6dVg.jpeg
 alt: "Malicious IP address analysis workflow"
 

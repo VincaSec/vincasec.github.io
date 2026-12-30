@@ -1,7 +1,9 @@
 ---
 title: "Sumnjiva mrežna aktivnost sa IP adrese državnog ASN-a"
 date: 2025-12-24
-categories: [Security, Network, Incidents]
+categories: [Security, Incidents]
+tags: [network, malicious-ip, nas]
+description: "Analiza sumnjive mrežne aktivnosti sa IP adrese unutar državnog ASN-a: ponavljani pokušaji pristupa mejl nalozima preko POP3 i IMAP servisa i mogući uzroci."
 ---
 
 Tokom decembra primećena je sumnjiva aktivnost na mreži koja potiče sa IP adrese unutar jednog državnog ASN-a. Nekoliko nezavisnih bezbednosnih servisa označilo je ovu IP adresu kao malicioznu, zbog ponavljanih pokušaja automatizovanog pristupa udaljenim sistemima, što ukazuje na moguće pokušaje prijave ili skeniranja servera.
